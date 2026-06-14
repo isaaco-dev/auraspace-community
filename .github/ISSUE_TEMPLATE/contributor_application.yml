@@ -1,0 +1,75 @@
+name: Contributor application
+description: Request invite-only access to the private AuraSpace codebase
+title: "[apply]: "
+labels:
+  - contributor-application
+body:
+  - type: markdown
+    attributes:
+      value: |
+        AuraSpace (`isaaco-dev/my-app`) is **private**. We review applications and send collaborator invites to accepted contributors.
+
+        **Do not** include passwords, API keys, or production credentials.
+
+  - type: input
+    id: github
+    attributes:
+      label: GitHub username
+      description: Required — we send the collaborator invite here
+      placeholder: your-github-handle
+    validations:
+      required: true
+
+  - type: dropdown
+    id: experience
+    attributes:
+      label: Experience level
+      options:
+        - Student / learning
+        - Junior (0–2 years)
+        - Mid (2–5 years)
+        - Senior (5+ years)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: interests
+    attributes:
+      label: What do you want to work on?
+      options:
+        - label: Documentation
+        - label: Unit / E2E tests
+        - label: i18n / copy
+        - label: UI / frontend
+        - label: Backend / API
+        - label: DevOps / CI (discuss first)
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why AuraSpace? What would you like to contribute?
+      description: 2–5 sentences — links to past work welcome
+    validations:
+      required: true
+
+  - type: dropdown
+    id: setup
+    attributes:
+      label: Preferred dev setup
+      options:
+        - GitHub Codespaces (recommended)
+        - Local clone + Docker
+        - VS Code Dev Container
+        - Not sure yet
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Acknowledgements
+      options:
+        - label: I understand the codebase is proprietary and access is invite-only
+        - label: I have read SECURITY.md and will not disclose vulnerabilities publicly
+    validations:
+      required: true
