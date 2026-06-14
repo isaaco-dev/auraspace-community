@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        AuraSpace (`isaaco-dev/my-app`) is **private**. We review applications and send collaborator invites to accepted contributors.
+        AuraSpace (`isaaco-dev/auraspace`) is **private**. We review applications and send collaborator invites to accepted contributors.
 
         **Do not** include passwords, API keys, or production credentials.
 

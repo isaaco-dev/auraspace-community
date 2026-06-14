@@ -1,12 +1,12 @@
 # Contributing to AuraSpace
 
-Thank you for your interest. AuraSpace is **proprietary** software — the codebase is in a **private** GitHub repository.
+Thank you for your interest. AuraSpace is **proprietary** software — the codebase is in the private repository [`isaaco-dev/auraspace`](https://github.com/isaaco-dev/auraspace).
 
 ## How to get access
 
 1. Open a [**Contributor application**](../../issues/new?template=contributor_application.yml) in this repo.
 2. Maintainer reviews your profile and motivation (typically within a few business days).
-3. If accepted, you receive a **collaborator invite** (Write) on `isaaco-dev/my-app`.
+3. If accepted, you receive a **collaborator invite** (Write) on `isaaco-dev/auraspace`.
 4. Follow onboarding: clone or **Codespaces** → first PR with CI green.
 
 No access is granted without an accepted application and explicit invite.
